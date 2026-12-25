@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2130" height="925" viewBox="0 0 2130 925">
+<defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#111820"/><stop offset="1" stop-color="#0c131c"/></linearGradient><filter id="s" x="-.1" y="-.15" width="1.2" height="1.3"><feGaussianBlur stdDeviation="2"/></filter></defs>
+<rect width="2130" height="925" fill="url(#bg)"/>
+<text x="1065" y="397" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="260" font-weight="900" letter-spacing="-8">YOUSAF SHOP</text>
+<path d="M500 447 C665 572 900 625 1085 625 C1220 625 1335 595 1475 530 Q1515 510 1490 550 C1370 674 1200 728 1045 727 C835 725 650 625 500 465 Q478 441 500 447Z" fill="#ff9900"/>
+<path d="M1395 474 Q1470 425 1552 438 Q1580 443 1576 472 L1533 567 Q1523 590 1512 581 Q1502 574 1513 552 L1540 490 Q1548 470 1525 466 Q1470 454 1405 489 Q1386 496 1385 484 Q1384 478 1395 474Z" fill="#ff9900"/>
+</svg>
